@@ -61,7 +61,7 @@ body{
 <body>
 
 <div class="header">
-    <h2>Admin Panel - Online Food Order System</h2>
+    <h2>Admin Panel - Cloud Khichen</h2>
     <a href="first.jsp" class="logout">Logout</a>
 </div>
 
@@ -69,7 +69,15 @@ body{
     <a href="order.jsp">Orders</a>
     <a href="login_customer.jsp">Login Customers</a>
     <a href="feedback.jsp">Feedback</a>
+     <a href="empdetail.jsp">employee details</a>
+     <a href="empadd.jsp">add employee</a>
+     <a href="delemp.jsp">delete employee</a>
+     <a href="empupdate.jsp">update employee salary</a>
 </div>
+
+
+   
+    
 
 <div class="content">
 
